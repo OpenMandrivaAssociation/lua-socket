@@ -4,7 +4,7 @@
 
 Name:		lua-socket
 Version:	3.1.0
-Release:	1
+Release:	2
 Summary:	Network access library for Lua
 License:	MIT
 Group:		Development/Other
